@@ -19,7 +19,8 @@
       <nav class="site-nav" aria-label="Main navigation">
         <a href="#features">Features</a>
         <a href="#how-it-works">How it works</a>
-        <a class="nav-cta" href="#access">Get access <span aria-hidden="true">↗</span></a>
+        <a class="github-link" href="https://github.com/chestnutbak/openplanner-website" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="nav-cta" href="#contact">Contact us <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
@@ -145,7 +146,7 @@
           <p class="eyebrow">Simple by design</p>
           <h2>From planning to service day, <span>stay in step.</span></h2>
           <p>OpenPlanner brings the practical details into one shared workspace for your organization.</p>
-          <a class="button button-light" href="#access">Find out about access <span aria-hidden="true">→</span></a>
+          <a class="button button-light" href="#contact">Ask about OpenPlanner <span aria-hidden="true">→</span></a>
         </div>
         <ol class="steps">
           <li><span class="step-number">01</span><div><h3>Bring your team together</h3><p>Set up people, teams and the roles that make your services work.</p></div></li>
@@ -155,13 +156,41 @@
       </div>
     </section>
 
-    <section class="access-section section-pad" id="access">
-      <div class="container access-card">
-        <div class="access-mark" aria-hidden="true">♪</div>
-        <p class="eyebrow">For your organization</p>
-        <h2>Planning works better <span>together.</span></h2>
-        <p>OpenPlanner is a private workspace for invited members. Ask your organization’s OpenPlanner administrator to invite you or help your team get started.</p>
-        <span class="access-note"><span aria-hidden="true">✦</span> Built to help teams serve with clarity and care.</span>
+    <section class="contact-section section-pad" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">For your organization</p>
+          <h2>Interested in OpenPlanner for your <span>team?</span></h2>
+          <p>Tell us a little about your organization. We’ll get back to you with more information about the SaaS version.</p>
+          <div class="contact-note">
+            <span class="note-icon" aria-hidden="true">✦</span>
+            <span>This is an inquiry, not an account signup or subscription.</span>
+          </div>
+        </div>
+        <form class="contact-form" action="contact.php" method="post">
+          <div class="form-row">
+            <label for="contact-name">Your name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="120" required>
+          </div>
+          <div class="form-row">
+            <label for="contact-email">Email address</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+          </div>
+          <div class="form-row">
+            <label for="contact-organization">Organization <span>(optional)</span></label>
+            <input id="contact-organization" name="organization" type="text" autocomplete="organization" maxlength="120">
+          </div>
+          <div class="form-row">
+            <label for="contact-message">How can we help?</label>
+            <textarea id="contact-message" name="message" rows="5" maxlength="2000" required></textarea>
+          </div>
+          <div class="form-trap" aria-hidden="true">
+            <label for="contact-website">Leave this field blank</label>
+            <input id="contact-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="button button-primary" type="submit">Send inquiry <span aria-hidden="true">→</span></button>
+          <p class="form-disclosure">Your message will be emailed to info@chestnut-it.com. We’ll use it to respond to your inquiry.</p>
+        </form>
       </div>
     </section>
   </main>
@@ -173,6 +202,7 @@
         <span class="brand-name">OpenPlanner</span>
       </a>
       <p>Plan well. Serve together.</p>
+      <a class="footer-github" href="https://github.com/chestnutbak/openplanner-website" target="_blank" rel="noopener noreferrer">View the project on GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </footer>
 </body>
